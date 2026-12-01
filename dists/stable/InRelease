@@ -1,0 +1,44 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: https://droidian-S20FE.github.io/adaptation-samsung-s20fe
+Label: Samsung S20 FE Droidian
+Suite: stable
+Codename: stable
+Version: 1.0
+Architectures: arm64
+Components: main
+Description: Droidian adaptation packages for Samsung Galaxy S20 FE
+Date: Tue, 01 Dec 2026 11:54:45 +0000
+MD5Sum:
+ db1b71141a1a49ba5a57920e82cbdc00              285 Release
+ 7a984e6265853f34671471e0bb401f5c             1094 main/binary-arm64/Packages
+ f9a95825afcdf315ff9d712d8427579e              515 main/binary-arm64/Packages.gz
+SHA1:
+ 401a325fa0355e25bd183324b0a40932c9618703              285 Release
+ eb418679bd044722877e5c2ecf80b1b75df884be             1094 main/binary-arm64/Packages
+ b2a8274ee99130eba3125f7597db74717d2b4077              515 main/binary-arm64/Packages.gz
+SHA256:
+ 22279f82e9e71c9240bde862d05641475d8323f1479117bb8d8f5320a6ad3870              285 Release
+ 8a673182be67a3cc48e3879467164490af7b1e46f88a07381d0f6fbfdc95e262             1094 main/binary-arm64/Packages
+ 7bfd5c7458ae5d1b1e649b81f3334a4d3c3e4de98ca5e1e2a622471f9bf52441              515 main/binary-arm64/Packages.gz
+SHA512:
+ 7a3eb3b2cc8efc5ece3c2be70101a1027c5dd0634b7d77e88b83f663b485498f77e5c7ba713cc877781218a2cc9ac6a26305fcb3bd295d71721e6fd4306daa69              285 Release
+ 1e252bf3443727423e2eb851a87be6b60981fe03c57826da5f8e1bc1570e52f41727dfd6a8335a07a99b24954438b1849a7cc0af3659a637faa7789ab7c94186             1094 main/binary-arm64/Packages
+ 7d9f7859ee913bf8745adc1720c6b27064bb2264f6e6d48f11641f472a0ad8b22f0fafc4a85bcaa985dfaef9fc4efcc618a27c7add0c550551e4bba20c03de5e              515 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE1eOwtLCgwbh027RqqbDh1XAkof4FAmsOtYUACgkQqbDh1XAk
+of5Ghg/+Jw/7MvBoRqfP0WxG58dPm9exIP8VqC068l3vFnimCMDIWzteGuh8FKbo
+BFGhfv0buqtWAwXwVoKVL03jcLvKlXooYiAlrbYzcgAa+33bBtstEQgfz+Gw0gKo
+A3KsCUk9cpVG3X5V/cNV3sGq+6zJ6hDRJ6jUNRHyWo/aKnE40OYUSnz7CwG/nswn
+S4MK8/6nOgibh2N/BUoqGRSaubdecv/0dPbtm/n4uZi6YSJK4OEHnbqQjL50WIVo
+PVxdmYWotgfBXDw8gOfBDejDZVZ4GCK75n8MuhXWAimC1BPNtF4ISQ4OhcJ28LAq
+LjuhX3OlVslbCioUrNp2XQTy1s9H7rGZoiP4vCfhBUNS8o0FWEzcThA/Ler0GqDC
+5/2Vmv4J0tH/qJ8HVRk16iChyMpKUWh1LBULMeU2sRJ3b6kQqT90nHTEsCAjGXDj
+Up5WGW2SQCmxE4jI18mas2O6MvGVWt26TDJyJodBf/xhyJ3ip4IEq+eMGrSrX7wW
+BQrYTqXHbOEngwGo91WgcNQPxQ11fEq39/53wGCL+6VXwHU2jB6qSKTLEdFClK0i
+Lc0J4t4+1IKhrQonmgIXpsvxET80b4owVZPaRFxrkYwRzUDEiFAIUHMGS7e1YkFI
+FXCU4pLzfQPnjBw3HfZO83MVuLMQoJHupdZIzVqQQVIkf5tdwTY=
+=08Rr
+-----END PGP SIGNATURE-----
